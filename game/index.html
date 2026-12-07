@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Lantern Keeper's Hut — a point and click game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; height: 100%; background: #10131f; display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; width: min(100vw, 177.78vh); height: min(100vh, 56.25vw); }
+  canvas { width: 100%; height: 100%; display: block; background: #1b2340; }
+  #tip { position: absolute; pointer-events: none; font: 14px/1.4 system-ui, sans-serif; color: #fff; background: rgba(10, 12, 24, .88); padding: 4px 10px; border-radius: 6px; border: 1px solid rgba(255, 255, 255, .3); display: none; white-space: nowrap; z-index: 2; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="tip"></div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
